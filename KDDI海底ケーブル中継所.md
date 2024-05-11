@@ -1,3 +1,6 @@
+
+![image](https://github.com/nanbuwks/20240504MinamibosoGeoSurvey/assets/5674030/92b3b5d0-c8f4-4b35-95fc-12bf843c6124)
+
 ![](https://lh3.googleusercontent.com/pw/AP1GczNRV4LwiD7YRElZGYKjPYxIIEG0RVv8Rb9njpFOYVCuIAsdVdS4IcM12ybpHGUQA4kTIoUSjYfLIndSJgT8H6VXJJrLXnCqM3y5CxiDtsXVpvvIKNRW4VktMIM7zVJK8G2RTpO9wM2lfQ3CR2xOPNJ0vQ=w1705-h1279-s-no-gm?authuser=0)
 
 
@@ -15,10 +18,12 @@
 
 
 
+2012年に SOUTEEAST ASIA JAPAN CABLE が敷設された当時の様子です。
+「KDDI千倉海底線中継センターへの光海底ケーブル陸揚げ」
+https://www.facebook.com/media/set/?set=a.422986334423740&type=3&paipv=0&eav=AfZx8VduJHRWTdacGpG6SSp0w8HXKWXS9E_ys6wNWL29rea8LyYmYOfPbec4q7463y8&_rdr
 
-
-
-
+「ASCII.jp：サーフィンのメッカ千倉にKDDIのSJCケーブルが陸揚げ！ (1/2)」
+https://ascii.jp/elem/000/000/744/744587/
 
 
 
