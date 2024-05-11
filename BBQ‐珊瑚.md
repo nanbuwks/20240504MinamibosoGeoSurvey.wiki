@@ -1,11 +1,13 @@
-![](https://lh3.googleusercontent.com/pw/AP1GczN6z7aTeHhVMiF8fbtTBlbLL_eEtnXpeGwxGeK7HWYaoVXB7dxDr0_Y7tk8d6w-d0JOF4zgnCN_886irM8h_G5zwAGWeAdCg7hRiZm0RPFJzXjEO6oxmqsFtV8_7Kmi7c_P6ePDgs2OotAlUGeU1i2KnQ=w1445-h1927-s-no-gm?authuser=0)
-
-
-
-
+ジオを楽しみながら
 ![](https://lh3.googleusercontent.com/pw/AP1GczNr75pNTtQyYo_cv5W8klhFm2YkwfYgVFGGeneH42pMfQTh21aI29sVZE9VXRVUzW8hd3X7t8YY5X3JYCnf3A477mMNtZUo-ZQV3FZ8ZiYt-22QsQ1ky2ZNBmAVdm3jHjRkGgev9qYV7ksj-Xd74fcI=w1705-h1280-s-no-gm?authuser=0)
 
 
+
+
+遅いバーベキュー。
+
+
+![](https://lh3.googleusercontent.com/pw/AP1GczN6z7aTeHhVMiF8fbtTBlbLL_eEtnXpeGwxGeK7HWYaoVXB7dxDr0_Y7tk8d6w-d0JOF4zgnCN_886irM8h_G5zwAGWeAdCg7hRiZm0RPFJzXjEO6oxmqsFtV8_7Kmi7c_P6ePDgs2OotAlUGeU1i2KnQ=w1445-h1927-s-no-gm?authuser=0)
 
 
 
