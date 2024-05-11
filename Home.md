@@ -6,11 +6,9 @@
 
 ![](https://lh3.googleusercontent.com/pw/AP1GczP9UZUsA6cqHpHbILVk5W8-vENvyyoqQXw-V6V4O9hNaQboln6_He8xVHQ2DAJ62Tv3TcDOpLmHTot_Ei0Qfbu4T527vhOLkLa6BTis20CF9Pkp7mmvWufNmizXj6-iWGk-zmsDcR4S7FpFV4CFlIfwDw=w1744-h785-s-no-gm?authuser=0)
 
-用語
+# 用語
 
-南房総の海岸段丘は過去の地震によって形成された面。
-
-地名「館山市沼」から、以下のように区別されている。
+南房総の海岸段丘は過去の地震によって形成された面。地名「館山市沼」から、以下のように区別されている。
 
 |||標高|
 |:---:|:---:|:---:|
