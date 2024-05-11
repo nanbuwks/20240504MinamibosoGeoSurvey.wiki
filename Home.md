@@ -2,6 +2,8 @@
 
 ## 観測場所
 
+房総半島南端
+
 ![image](https://github.com/nanbuwks/20240504-/assets/5674030/620e1cd2-ca3d-4cbb-b47c-cff3214b0a9a)
 
 ## 目的
