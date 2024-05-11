@@ -23,12 +23,6 @@
 化石の調査を行います。
 ![](https://lh3.googleusercontent.com/pw/AP1GczNr75pNTtQyYo_cv5W8klhFm2YkwfYgVFGGeneH42pMfQTh21aI29sVZE9VXRVUzW8hd3X7t8YY5X3JYCnf3A477mMNtZUo-ZQV3FZ8ZiYt-22QsQ1ky2ZNBmAVdm3jHjRkGgev9qYV7ksj-Xd74fcI=w1705-h1280-s-no-gm?authuser=0)
 
-
-珊瑚化石
-![](https://lh3.googleusercontent.com/pw/AP1GczPATlXRkA4s9aid-niur9RJxO3yzlVqJr3vK-nonHdwQswTj25szOqFHSAll0MOKj1UM_aZE05ifTO-Yb5A9a4O0sHF5oPbu8ZJdvsIwiJ6z_mAC9d6QoVT4luuntnFTxbpXA7uW23ud9s43frqjlqWkg=w1705-h768-s-no-gm?authuser=0)
-生痕化石?
-
-![](https://lh3.googleusercontent.com/pw/AP1GczPi1r7WRhvhJGwYa8AF36BgUGji0wMp3dD9CoXTK25D7UPq9RwhpCWZN5OWJ969KUdM75SaepjkPn9XNOUr-1nSEUeJJpB4oqyr08Hhln4p9U1ZF5MFLWpo2HSUkvCJiUGPEAPoDJ5mLnGzsMR7oVJtNg=w1705-h768-s-no-gm?authuser=0)
 珊瑚化石
 
 ![](https://lh3.googleusercontent.com/pw/AP1GczM5_vIQmIQ4EytUTnohtRhIXmgijDa31OnjmdsSKG45_HOM6wOltS-4Zf6MJuD2CHneJ45TbuyLgd38FJ3Xx1qqnON-ya7tT5yu0OrLCATLh0V2JrY3KxN6E6jBS7hPHc5cCAiIP9qGq7WABK37oSSBLQ=w1705-h768-s-no-gm?authuser=0)
@@ -37,6 +31,12 @@
 
 ![](https://lh3.googleusercontent.com/pw/AP1GczOHDG2S8Mmx4JkW3ZqKnoDk1dIZbE70Sb9I3SJNh-S-wYE5-MP7irB_KJdy_dywgUm_6fUkoA67FzeRRcnk9MLqifbqSx0XeCHcAF542yD18yl3H-HmCPbGarWZFD5yJfjAdh3RzVLtCwqnJX1Sp16gWA=w1705-h768-s-no-gm?authuser=0)
 
+
+珊瑚化石
+![](https://lh3.googleusercontent.com/pw/AP1GczPATlXRkA4s9aid-niur9RJxO3yzlVqJr3vK-nonHdwQswTj25szOqFHSAll0MOKj1UM_aZE05ifTO-Yb5A9a4O0sHF5oPbu8ZJdvsIwiJ6z_mAC9d6QoVT4luuntnFTxbpXA7uW23ud9s43frqjlqWkg=w1705-h768-s-no-gm?authuser=0)
+生痕化石?
+
+![](https://lh3.googleusercontent.com/pw/AP1GczPi1r7WRhvhJGwYa8AF36BgUGji0wMp3dD9CoXTK25D7UPq9RwhpCWZN5OWJ969KUdM75SaepjkPn9XNOUr-1nSEUeJJpB4oqyr08Hhln4p9U1ZF5MFLWpo2HSUkvCJiUGPEAPoDJ5mLnGzsMR7oVJtNg=w1705-h768-s-no-gm?authuser=0)
 
 
 サンセットバーベキューとなりました。
