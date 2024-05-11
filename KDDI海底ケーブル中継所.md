@@ -9,11 +9,14 @@
 
 ![](https://lh3.googleusercontent.com/pw/AP1GczO0DXpMEp1CofvyBziuOpf8mfydBhmtfEuFVuBj1ikS44Wnv6PDAcWyr8ZIVPcI0o6QhlYq92RT0zBBj0zHO4GNppOAuLThJQrxrtUFvCNh-UQYelH5Qj8BhK4ZYynFN4kMtHcpzoIaI8YUeM1tq1lZvQ=w1705-h1279-s-no-gm?authuser=0)
 
+海岸にある黒い影は何かな・・・単なるごみでした。
 
 
 
 ![](https://lh3.googleusercontent.com/pw/AP1GczOsvP_f8FTBpAkC7iFSeT3PqN5m0Y55z_DOPD0rfmkVp3Ow7pFHuOBDcb7DnKISTGNL-rhJHgoiRuQzSXYTBdkznxKgKhm9rjgGtMVn-ctZz3wsyOmc9Oro8XmSZd9d7amV4w4Y-M-9ctg8cZcAXl-Zfg=w2101-h1576-s-no-gm?authuser=0)
 
+
+海岸から見た中継所のシルエット。タワーはかつてマイクロ波無線通信を行っていたアンテナの名残です。
 
 ![](https://lh3.googleusercontent.com/pw/AP1GczNpSSTzXsQcQxP00hb2AWPqmgCzt_zY1RJEl8HLGeb4ejbAtuUr1akRFCxu_0O0RL6fhWX2pOwD-28GfMQq-mBiHxDhm6iBPtRlODQ2F_o_p71MiKEl3t7N1mebx1N3ClGnTWoKncXQY1_Exr3qLYwBpg=w1705-h768-s-no-gm?authuser=0)
 
